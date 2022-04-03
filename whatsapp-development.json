@@ -1,1 +1,1 @@
-{"date":"2022-04-04T00:00:00+05:30","timestamp":1763346592377,"commitType":"style","commitMessage":"Refactor component styling","progress":{"feature":91,"bugFixes":86,"performance":23,"security":81},"version":"4.0.29","buildNumber":3242}
+{"date":"2022-04-04T00:00:00+05:30","timestamp":1763346592946,"commitType":"fix","commitMessage":"Resolve video call quality","progress":{"feature":61,"bugFixes":54,"performance":86,"security":33},"version":"1.5.96","buildNumber":4620}
