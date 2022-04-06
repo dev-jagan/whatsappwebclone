@@ -1,1 +1,1 @@
-{"date":"2022-04-06T00:00:00+05:30","timestamp":1763346594318,"commitType":"feat","commitMessage":"Create message scheduling feature","progress":{"feature":25,"bugFixes":48,"performance":3,"security":59},"version":"0.3.70","buildNumber":4430}
+{"date":"2022-04-07T00:00:00+05:30","timestamp":1763346595017,"commitType":"fix","commitMessage":"Fix chat history loading","progress":{"feature":68,"bugFixes":46,"performance":83,"security":21},"version":"6.8.30","buildNumber":8028}
