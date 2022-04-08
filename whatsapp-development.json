@@ -1,1 +1,1 @@
-{"date":"2022-04-09T00:00:00+05:30","timestamp":1763346598884,"commitType":"feat","commitMessage":"Add file sharing capability","progress":{"feature":48,"bugFixes":97,"performance":86,"security":71},"version":"9.1.64","buildNumber":8116}
+{"date":"2022-04-09T00:00:00+05:30","timestamp":1763346599385,"commitType":"chore","commitMessage":"Optimize image assets","progress":{"feature":6,"bugFixes":65,"performance":67,"security":90},"version":"6.8.13","buildNumber":6289}
