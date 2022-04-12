@@ -1,1 +1,1 @@
-{"date":"2022-04-13T00:00:00+05:30","timestamp":1763346603723,"commitType":"fix","commitMessage":"Resolve message encryption issue","progress":{"feature":99,"bugFixes":7,"performance":86,"security":66},"version":"1.8.89","buildNumber":6653}
+{"date":"2022-04-13T00:00:00+05:30","timestamp":1763346604199,"commitType":"feat","commitMessage":"Add message threading/reply feature","progress":{"feature":42,"bugFixes":20,"performance":80,"security":45},"version":"8.5.65","buildNumber":7235}
