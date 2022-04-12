@@ -1,1 +1,1 @@
-{"date":"2022-04-12T00:00:00+05:30","timestamp":1763346602999,"commitType":"feat","commitMessage":"Add location sharing feature","progress":{"feature":58,"bugFixes":44,"performance":98,"security":3},"version":"7.4.48","buildNumber":381}
+{"date":"2022-04-13T00:00:00+05:30","timestamp":1763346603723,"commitType":"fix","commitMessage":"Resolve message encryption issue","progress":{"feature":99,"bugFixes":7,"performance":86,"security":66},"version":"1.8.89","buildNumber":6653}
