@@ -1,1 +1,1 @@
-{"date":"2022-04-16T00:00:00+05:30","timestamp":1763346607808,"commitType":"style","commitMessage":"Improve accessibility colors","progress":{"feature":74,"bugFixes":79,"performance":29,"security":39},"version":"1.4.55","buildNumber":8104}
+{"date":"2022-04-18T00:00:00+05:30","timestamp":1763346608710,"commitType":"feat","commitMessage":"Add GIF and sticker support","progress":{"feature":67,"bugFixes":8,"performance":11,"security":67},"version":"5.7.40","buildNumber":9124}
