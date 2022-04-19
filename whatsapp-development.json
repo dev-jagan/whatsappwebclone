@@ -1,1 +1,1 @@
-{"date":"2022-04-20T00:00:00+05:30","timestamp":1763346610675,"commitType":"fix","commitMessage":"Fix GIF loading issue","progress":{"feature":74,"bugFixes":19,"performance":89,"security":73},"version":"3.9.31","buildNumber":981}
+{"date":"2022-04-20T00:00:00+05:30","timestamp":1763346611165,"commitType":"feat","commitMessage":"Add real-time messaging functionality","progress":{"feature":44,"bugFixes":52,"performance":13,"security":77},"version":"1.0.65","buildNumber":8140}
