@@ -1,1 +1,1 @@
-{"date":"2022-04-21T00:00:00+05:30","timestamp":1763346612833,"commitType":"fix","commitMessage":"Fix notification bug","progress":{"feature":19,"bugFixes":77,"performance":68,"security":64},"version":"3.2.99","buildNumber":9422}
+{"date":"2022-04-22T00:00:00+05:30","timestamp":1763346613580,"commitType":"feat","commitMessage":"Add message threading/reply feature","progress":{"feature":81,"bugFixes":39,"performance":21,"security":67},"version":"8.3.23","buildNumber":7365}
