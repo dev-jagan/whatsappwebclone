@@ -1,1 +1,1 @@
-{"date":"2022-04-22T00:00:00+05:30","timestamp":1763346614065,"commitType":"feat","commitMessage":"Add message threading/reply feature","progress":{"feature":30,"bugFixes":30,"performance":27,"security":97},"version":"8.0.62","buildNumber":9008}
+{"date":"2022-04-23T00:00:00+05:30","timestamp":1763346614747,"commitType":"chore","commitMessage":"Add code linting rules","progress":{"feature":60,"bugFixes":79,"performance":71,"security":86},"version":"1.8.74","buildNumber":9919}
