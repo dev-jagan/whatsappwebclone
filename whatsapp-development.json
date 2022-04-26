@@ -1,1 +1,1 @@
-{"date":"2022-04-26T00:00:00+05:30","timestamp":1763346617893,"commitType":"chore","commitMessage":"Update testing configuration","progress":{"feature":32,"bugFixes":70,"performance":61,"security":96},"version":"9.4.39","buildNumber":2457}
+{"date":"2022-04-27T00:00:00+05:30","timestamp":1763346618594,"commitType":"feat","commitMessage":"Create notification system","progress":{"feature":88,"bugFixes":41,"performance":29,"security":71},"version":"5.1.86","buildNumber":9080}
