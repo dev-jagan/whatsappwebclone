@@ -1,1 +1,1 @@
-{"date":"2022-04-29T00:00:00+05:30","timestamp":1763346622900,"commitType":"fix","commitMessage":"Resolve UI rendering bug","progress":{"feature":30,"bugFixes":87,"performance":73,"security":74},"version":"3.9.96","buildNumber":129}
+{"date":"2022-04-30T00:00:00+05:30","timestamp":1763346623599,"commitType":"fix","commitMessage":"Resolve UI rendering bug","progress":{"feature":48,"bugFixes":88,"performance":44,"security":44},"version":"8.9.90","buildNumber":8429}
