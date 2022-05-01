@@ -1,1 +1,1 @@
-{"date":"2022-05-01T00:00:00+05:30","timestamp":1763346624776,"commitType":"fix","commitMessage":"Fix group chat permissions","progress":{"feature":48,"bugFixes":83,"performance":59,"security":89},"version":"6.4.97","buildNumber":3756}
+{"date":"2022-05-02T00:00:00+05:30","timestamp":1763346625483,"commitType":"feat","commitMessage":"Add emoji picker and reactions","progress":{"feature":40,"bugFixes":14,"performance":65,"security":68},"version":"6.1.24","buildNumber":6383}
