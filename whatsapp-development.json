@@ -1,1 +1,1 @@
-{"date":"2022-05-11T00:00:00+05:30","timestamp":1763346638533,"commitType":"chore","commitMessage":"Update CI/CD pipeline","progress":{"feature":86,"bugFixes":8,"performance":74,"security":31},"version":"1.8.95","buildNumber":8299}
+{"date":"2022-05-12T00:00:00+05:30","timestamp":1763346639211,"commitType":"refactor","commitMessage":"Optimize API calls","progress":{"feature":18,"bugFixes":27,"performance":40,"security":28},"version":"1.8.6","buildNumber":1420}
