@@ -1,1 +1,1 @@
-{"date":"2022-05-12T00:00:00+05:30","timestamp":1763346639211,"commitType":"refactor","commitMessage":"Optimize API calls","progress":{"feature":18,"bugFixes":27,"performance":40,"security":28},"version":"1.8.6","buildNumber":1420}
+{"date":"2022-05-12T00:00:00+05:30","timestamp":1763346639717,"commitType":"fix","commitMessage":"Fix group chat permissions","progress":{"feature":30,"bugFixes":64,"performance":6,"security":9},"version":"5.9.3","buildNumber":8758}
