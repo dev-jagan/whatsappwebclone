@@ -1,1 +1,1 @@
-{"date":"2022-05-12T00:00:00+05:30","timestamp":1763346639717,"commitType":"fix","commitMessage":"Fix group chat permissions","progress":{"feature":30,"bugFixes":64,"performance":6,"security":9},"version":"5.9.3","buildNumber":8758}
+{"date":"2022-05-13T00:00:00+05:30","timestamp":1763346640380,"commitType":"fix","commitMessage":"Resolve dark mode toggle","progress":{"feature":65,"bugFixes":79,"performance":47,"security":46},"version":"9.3.77","buildNumber":1559}
