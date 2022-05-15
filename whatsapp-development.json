@@ -1,1 +1,1 @@
-{"date":"2022-05-16T00:00:00+05:30","timestamp":1763346643865,"commitType":"feat","commitMessage":"Add emoji picker and reactions","progress":{"feature":16,"bugFixes":10,"performance":22,"security":4},"version":"3.5.36","buildNumber":3375}
+{"date":"2022-05-16T00:00:00+05:30","timestamp":1763346644330,"commitType":"style","commitMessage":"Update contact list UI","progress":{"feature":9,"bugFixes":60,"performance":70,"security":24},"version":"8.7.16","buildNumber":343}
