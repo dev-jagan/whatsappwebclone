@@ -1,1 +1,1 @@
-{"date":"2022-05-19T00:00:00+05:30","timestamp":1763346649333,"commitType":"chore","commitMessage":"Clean up unused code","progress":{"feature":68,"bugFixes":46,"performance":17,"security":86},"version":"2.1.26","buildNumber":7251}
+{"date":"2022-05-19T00:00:00+05:30","timestamp":1763346649838,"commitType":"fix","commitMessage":"Fix message threading issue","progress":{"feature":56,"bugFixes":17,"performance":15,"security":70},"version":"6.1.8","buildNumber":3077}
