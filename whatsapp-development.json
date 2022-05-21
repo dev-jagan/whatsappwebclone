@@ -1,1 +1,1 @@
-{"date":"2022-05-21T00:00:00+05:30","timestamp":1763346652696,"commitType":"feat","commitMessage":"Implement voice call feature","progress":{"feature":43,"bugFixes":49,"performance":54,"security":65},"version":"8.0.12","buildNumber":5279}
+{"date":"2022-05-22T00:00:00+05:30","timestamp":1763346653394,"commitType":"test","commitMessage":"Add security tests","progress":{"feature":79,"bugFixes":50,"performance":87,"security":27},"version":"1.0.6","buildNumber":8051}
