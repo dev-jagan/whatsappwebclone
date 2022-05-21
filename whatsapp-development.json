@@ -1,1 +1,1 @@
-{"date":"2022-05-22T00:00:00+05:30","timestamp":1763346653932,"commitType":"feat","commitMessage":"Add message translation feature","progress":{"feature":96,"bugFixes":6,"performance":29,"security":54},"version":"9.4.33","buildNumber":5570}
+{"date":"2022-05-22T00:00:00+05:30","timestamp":1763346654404,"commitType":"fix","commitMessage":"Resolve video call quality","progress":{"feature":93,"bugFixes":80,"performance":67,"security":8},"version":"8.2.27","buildNumber":8231}
