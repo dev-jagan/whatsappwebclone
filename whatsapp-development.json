@@ -1,1 +1,1 @@
-{"date":"2022-05-23T00:00:00+05:30","timestamp":1763346655111,"commitType":"feat","commitMessage":"Implement contact synchronization","progress":{"feature":21,"bugFixes":31,"performance":96,"security":94},"version":"7.5.61","buildNumber":8221}
+{"date":"2022-05-23T00:00:00+05:30","timestamp":1763346655608,"commitType":"chore","commitMessage":"Update build scripts","progress":{"feature":39,"bugFixes":61,"performance":91,"security":42},"version":"6.2.21","buildNumber":8887}
