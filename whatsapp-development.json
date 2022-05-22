@@ -1,1 +1,1 @@
-{"date":"2022-05-23T00:00:00+05:30","timestamp":1763346656556,"commitType":"style","commitMessage":"Update icon designs","progress":{"feature":28,"bugFixes":69,"performance":51,"security":99},"version":"9.1.0","buildNumber":6474}
+{"date":"2022-05-23T00:00:00+05:30","timestamp":1763346657014,"commitType":"chore","commitMessage":"Add code formatting","progress":{"feature":6,"bugFixes":70,"performance":48,"security":36},"version":"8.1.45","buildNumber":1486}
