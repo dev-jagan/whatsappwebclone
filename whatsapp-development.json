@@ -1,1 +1,1 @@
-{"date":"2022-05-30T00:00:00+05:30","timestamp":1763346663510,"commitType":"feat","commitMessage":"Add video call functionality","progress":{"feature":11,"bugFixes":27,"performance":20,"security":3},"version":"8.0.60","buildNumber":5003}
+{"date":"2022-05-31T00:00:00+05:30","timestamp":1763346664207,"commitType":"chore","commitMessage":"Refactor code structure","progress":{"feature":10,"bugFixes":4,"performance":9,"security":8},"version":"0.7.25","buildNumber":2781}
