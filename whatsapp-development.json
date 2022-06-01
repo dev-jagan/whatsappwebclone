@@ -1,1 +1,1 @@
-{"date":"2022-06-02T00:00:00+05:30","timestamp":1763346666560,"commitType":"fix","commitMessage":"Fix chat history loading","progress":{"feature":83,"bugFixes":31,"performance":22,"security":66},"version":"9.3.3","buildNumber":3226}
+{"date":"2022-06-02T00:00:00+05:30","timestamp":1763346667051,"commitType":"chore","commitMessage":"Update build scripts","progress":{"feature":7,"bugFixes":71,"performance":81,"security":23},"version":"5.4.33","buildNumber":7638}
