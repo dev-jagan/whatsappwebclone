@@ -1,1 +1,1 @@
-{"date":"2022-06-08T00:00:00+05:30","timestamp":1763346672395,"commitType":"refactor","commitMessage":"Refactor messaging service","progress":{"feature":15,"bugFixes":70,"performance":46,"security":63},"version":"3.9.4","buildNumber":5829}
+{"date":"2022-06-08T00:00:00+05:30","timestamp":1763346672981,"commitType":"docs","commitMessage":"Add testing guidelines","progress":{"feature":10,"bugFixes":81,"performance":15,"security":77},"version":"8.4.2","buildNumber":8749}
