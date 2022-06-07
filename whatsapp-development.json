@@ -1,1 +1,1 @@
-{"date":"2022-06-08T00:00:00+05:30","timestamp":1763346672981,"commitType":"docs","commitMessage":"Add testing guidelines","progress":{"feature":10,"bugFixes":81,"performance":15,"security":77},"version":"8.4.2","buildNumber":8749}
+{"date":"2022-06-08T00:00:00+05:30","timestamp":1763346673438,"commitType":"chore","commitMessage":"Optimize image assets","progress":{"feature":94,"bugFixes":78,"performance":90,"security":54},"version":"5.8.76","buildNumber":766}
