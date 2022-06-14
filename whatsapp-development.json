@@ -1,1 +1,1 @@
-{"date":"2022-06-15T00:00:00+05:30","timestamp":1763346678808,"commitType":"style","commitMessage":"Update animation styles","progress":{"feature":39,"bugFixes":87,"performance":66,"security":99},"version":"2.5.38","buildNumber":7935}
+{"date":"2022-06-15T00:00:00+05:30","timestamp":1763346679347,"commitType":"fix","commitMessage":"Fix emoji picker crash","progress":{"feature":35,"bugFixes":81,"performance":40,"security":83},"version":"9.9.65","buildNumber":8915}
