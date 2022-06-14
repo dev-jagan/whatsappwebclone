@@ -1,1 +1,1 @@
-{"date":"2022-06-15T00:00:00+05:30","timestamp":1763346679347,"commitType":"fix","commitMessage":"Fix emoji picker crash","progress":{"feature":35,"bugFixes":81,"performance":40,"security":83},"version":"9.9.65","buildNumber":8915}
+{"date":"2022-06-15T00:00:00+05:30","timestamp":1763346679838,"commitType":"style","commitMessage":"Improve chat bubble aesthetics","progress":{"feature":0,"bugFixes":17,"performance":84,"security":19},"version":"2.0.52","buildNumber":3217}
