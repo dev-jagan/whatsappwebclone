@@ -1,1 +1,1 @@
-{"date":"2022-06-20T00:00:00+05:30","timestamp":1763346683900,"commitType":"refactor","commitMessage":"Refactor data models","progress":{"feature":52,"bugFixes":43,"performance":26,"security":26},"version":"9.1.90","buildNumber":6978}
+{"date":"2022-06-20T00:00:00+05:30","timestamp":1763346684390,"commitType":"feat","commitMessage":"Add emoji picker and reactions","progress":{"feature":78,"bugFixes":48,"performance":10,"security":99},"version":"9.5.2","buildNumber":1142}
