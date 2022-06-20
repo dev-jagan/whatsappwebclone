@@ -1,1 +1,1 @@
-{"date":"2022-06-21T00:00:00+05:30","timestamp":1763346685071,"commitType":"fix","commitMessage":"Fix emoji picker crash","progress":{"feature":93,"bugFixes":54,"performance":58,"security":44},"version":"7.4.10","buildNumber":8143}
+{"date":"2022-06-21T00:00:00+05:30","timestamp":1763346685560,"commitType":"feat","commitMessage":"Add custom themes support","progress":{"feature":91,"bugFixes":62,"performance":6,"security":34},"version":"1.7.4","buildNumber":7835}
