@@ -1,1 +1,1 @@
-{"date":"2022-06-21T00:00:00+05:30","timestamp":1763346685560,"commitType":"feat","commitMessage":"Add custom themes support","progress":{"feature":91,"bugFixes":62,"performance":6,"security":34},"version":"1.7.4","buildNumber":7835}
+{"date":"2022-06-21T00:00:00+05:30","timestamp":1763346686025,"commitType":"fix","commitMessage":"Fix message threading issue","progress":{"feature":44,"bugFixes":9,"performance":1,"security":84},"version":"8.2.14","buildNumber":3831}
