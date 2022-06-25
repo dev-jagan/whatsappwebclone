@@ -1,1 +1,1 @@
-{"date":"2022-06-26T00:00:00+05:30","timestamp":1763346692353,"commitType":"feat","commitMessage":"Add location sharing feature","progress":{"feature":70,"bugFixes":89,"performance":56,"security":49},"version":"4.4.13","buildNumber":1462}
+{"date":"2022-06-26T00:00:00+05:30","timestamp":1763346692837,"commitType":"fix","commitMessage":"Resolve file sharing bug","progress":{"feature":49,"bugFixes":84,"performance":78,"security":45},"version":"0.0.2","buildNumber":34}
