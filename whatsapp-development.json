@@ -1,1 +1,1 @@
-{"date":"2022-06-25T00:00:00+05:30","timestamp":1763346691668,"commitType":"feat","commitMessage":"Add voice message recording","progress":{"feature":76,"bugFixes":91,"performance":47,"security":13},"version":"3.7.42","buildNumber":8877}
+{"date":"2022-06-26T00:00:00+05:30","timestamp":1763346692353,"commitType":"feat","commitMessage":"Add location sharing feature","progress":{"feature":70,"bugFixes":89,"performance":56,"security":49},"version":"4.4.13","buildNumber":1462}
