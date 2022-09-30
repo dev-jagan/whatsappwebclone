@@ -1,1 +1,1 @@
-{"date":"2022-11-30T00:00:00+05:30","timestamp":1763345340003,"commitType":"chore","commitMessage":"Refactor component hierarchy","progress":{"feature":65,"bugFixes":78,"performance":3,"security":10},"version":"0.4.85","buildNumber":5160}
+{"date":"2022-10-01T00:00:00+05:30","timestamp":1763345481330,"commitType":"feat","commitMessage":"Add emoji picker and reactions","progress":{"feature":19,"bugFixes":26,"performance":87,"security":43},"version":"1.2.46","buildNumber":5807}
