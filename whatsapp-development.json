@@ -1,1 +1,1 @@
-{"date":"2022-10-01T00:00:00+05:30","timestamp":1763345482349,"commitType":"docs","commitMessage":"Add README updates","progress":{"feature":31,"bugFixes":39,"performance":73,"security":5},"version":"2.4.16","buildNumber":8471}
+{"date":"2022-10-02T00:00:00+05:30","timestamp":1763345483085,"commitType":"feat","commitMessage":"Add user profile and settings page","progress":{"feature":74,"bugFixes":71,"performance":96,"security":5},"version":"5.7.3","buildNumber":8952}
