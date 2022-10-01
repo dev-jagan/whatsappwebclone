@@ -1,1 +1,1 @@
-{"date":"2022-10-02T00:00:00+05:30","timestamp":1763345261398,"commitType":"feat","commitMessage":"Add location sharing feature","progress":{"feature":82,"bugFixes":84,"performance":3,"security":3},"version":"2.6.69","buildNumber":8099}
+{"date":"2022-10-02T00:00:00+05:30","timestamp":1763345261965,"commitType":"fix","commitMessage":"Fix notification bug","progress":{"feature":15,"bugFixes":24,"performance":65,"security":49},"version":"9.8.28","buildNumber":3928}
