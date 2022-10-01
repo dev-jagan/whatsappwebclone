@@ -1,1 +1,1 @@
-{"date":"2022-10-02T00:00:00+05:30","timestamp":1763345261965,"commitType":"fix","commitMessage":"Fix notification bug","progress":{"feature":15,"bugFixes":24,"performance":65,"security":49},"version":"9.8.28","buildNumber":3928}
+{"date":"2022-10-02T00:00:00+05:30","timestamp":1763345262503,"commitType":"style","commitMessage":"Update font sizes and typography","progress":{"feature":57,"bugFixes":41,"performance":0,"security":23},"version":"8.5.74","buildNumber":3053}
