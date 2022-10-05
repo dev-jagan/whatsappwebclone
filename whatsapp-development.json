@@ -1,1 +1,1 @@
-{"date":"2022-10-06T00:00:00+05:30","timestamp":1763345265937,"commitType":"fix","commitMessage":"Fix authentication flow","progress":{"feature":59,"bugFixes":97,"performance":40,"security":13},"version":"0.1.55","buildNumber":9695}
+{"date":"2022-10-06T00:00:00+05:30","timestamp":1763345266460,"commitType":"fix","commitMessage":"Fix authentication flow","progress":{"feature":5,"bugFixes":52,"performance":3,"security":0},"version":"0.6.38","buildNumber":399}
