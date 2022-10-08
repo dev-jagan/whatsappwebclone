@@ -1,1 +1,1 @@
-{"date":"2022-10-09T00:00:00+05:30","timestamp":1763345492598,"commitType":"chore","commitMessage":"Add code linting rules","progress":{"feature":1,"bugFixes":43,"performance":21,"security":84},"version":"8.7.29","buildNumber":611}
+{"date":"2022-10-09T00:00:00+05:30","timestamp":1763345493090,"commitType":"style","commitMessage":"Update animation styles","progress":{"feature":92,"bugFixes":80,"performance":96,"security":65},"version":"0.7.51","buildNumber":3685}
