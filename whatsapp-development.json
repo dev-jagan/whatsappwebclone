@@ -1,1 +1,1 @@
-{"date":"2022-10-10T00:00:00+05:30","timestamp":1763345271546,"commitType":"chore","commitMessage":"Update dependencies","progress":{"feature":4,"bugFixes":8,"performance":53,"security":99},"version":"1.5.90","buildNumber":7770}
+{"date":"2022-10-10T00:00:00+05:30","timestamp":1763345272037,"commitType":"fix","commitMessage":"Resolve theme switching bug","progress":{"feature":72,"bugFixes":59,"performance":18,"security":91},"version":"0.0.11","buildNumber":4706}
