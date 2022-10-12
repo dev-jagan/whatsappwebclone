@@ -1,1 +1,1 @@
-{"date":"2022-10-12T00:00:00+05:30","timestamp":1763345275008,"commitType":"fix","commitMessage":"Resolve message encryption issue","progress":{"feature":98,"bugFixes":40,"performance":53,"security":96},"version":"1.7.29","buildNumber":4911}
+{"date":"2022-10-13T00:00:00+05:30","timestamp":1763345275731,"commitType":"style","commitMessage":"Refactor CSS for better performance","progress":{"feature":78,"bugFixes":23,"performance":39,"security":33},"version":"3.9.43","buildNumber":4613}
