@@ -1,1 +1,1 @@
-{"date":"2022-10-14T00:00:00+05:30","timestamp":1763345277950,"commitType":"feat","commitMessage":"Implement message encryption","progress":{"feature":31,"bugFixes":16,"performance":95,"security":7},"version":"4.4.73","buildNumber":9739}
+{"date":"2022-10-14T00:00:00+05:30","timestamp":1763345278457,"commitType":"feat","commitMessage":"Implement voice call feature","progress":{"feature":74,"bugFixes":43,"performance":81,"security":12},"version":"3.0.48","buildNumber":6101}
