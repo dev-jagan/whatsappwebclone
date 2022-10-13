@@ -1,1 +1,1 @@
-{"date":"2022-10-13T00:00:00+05:30","timestamp":1763345498685,"commitType":"feat","commitMessage":"Add voice message recording","progress":{"feature":3,"bugFixes":70,"performance":59,"security":54},"version":"1.1.26","buildNumber":5629}
+{"date":"2022-10-14T00:00:00+05:30","timestamp":1763345499470,"commitType":"feat","commitMessage":"Create backup and restore functionality","progress":{"feature":48,"bugFixes":6,"performance":82,"security":31},"version":"4.6.87","buildNumber":3804}
