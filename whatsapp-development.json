@@ -1,1 +1,1 @@
-{"date":"2022-10-17T00:00:00+05:30","timestamp":1763345283346,"commitType":"style","commitMessage":"Update icon designs","progress":{"feature":10,"bugFixes":27,"performance":76,"security":46},"version":"0.3.2","buildNumber":8180}
+{"date":"2022-10-18T00:00:00+05:30","timestamp":1763345284035,"commitType":"fix","commitMessage":"Fix GIF loading issue","progress":{"feature":77,"bugFixes":45,"performance":32,"security":99},"version":"5.5.44","buildNumber":1983}
