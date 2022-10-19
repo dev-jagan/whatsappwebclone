@@ -1,1 +1,1 @@
-{"date":"2022-10-20T00:00:00+05:30","timestamp":1763345286027,"commitType":"docs","commitMessage":"Add API reference docs","progress":{"feature":69,"bugFixes":14,"performance":6,"security":19},"version":"1.0.4","buildNumber":3495}
+{"date":"2022-10-20T00:00:00+05:30","timestamp":1763345286629,"commitType":"chore","commitMessage":"Refactor code structure","progress":{"feature":62,"bugFixes":57,"performance":89,"security":19},"version":"4.0.94","buildNumber":3421}
