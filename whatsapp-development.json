@@ -1,1 +1,1 @@
-{"date":"2022-10-20T00:00:00+05:30","timestamp":1763345510190,"commitType":"refactor","commitMessage":"Refactor testing structure","progress":{"feature":13,"bugFixes":86,"performance":64,"security":8},"version":"8.0.3","buildNumber":6841}
+{"date":"2022-10-21T00:00:00+05:30","timestamp":1763345510865,"commitType":"fix","commitMessage":"Resolve voice message playback","progress":{"feature":93,"bugFixes":5,"performance":73,"security":25},"version":"8.6.59","buildNumber":6351}
