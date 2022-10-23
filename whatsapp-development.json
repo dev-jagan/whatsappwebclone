@@ -1,1 +1,1 @@
-{"date":"2022-10-24T00:00:00+05:30","timestamp":1763345291672,"commitType":"fix","commitMessage":"Fix contact search functionality","progress":{"feature":8,"bugFixes":11,"performance":45,"security":77},"version":"9.4.22","buildNumber":2482}
+{"date":"2022-10-24T00:00:00+05:30","timestamp":1763345292260,"commitType":"feat","commitMessage":"Add emoji picker and reactions","progress":{"feature":56,"bugFixes":48,"performance":51,"security":95},"version":"6.6.72","buildNumber":6929}
