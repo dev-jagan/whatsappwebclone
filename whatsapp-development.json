@@ -1,1 +1,1 @@
-{"date":"2022-10-24T00:00:00+05:30","timestamp":1763345292260,"commitType":"feat","commitMessage":"Add emoji picker and reactions","progress":{"feature":56,"bugFixes":48,"performance":51,"security":95},"version":"6.6.72","buildNumber":6929}
+{"date":"2022-10-24T00:00:00+05:30","timestamp":1763345292759,"commitType":"fix","commitMessage":"Resolve message encryption issue","progress":{"feature":4,"bugFixes":80,"performance":79,"security":15},"version":"6.1.28","buildNumber":3436}
