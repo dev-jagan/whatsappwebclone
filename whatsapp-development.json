@@ -1,1 +1,1 @@
-{"date":"2022-10-24T00:00:00+05:30","timestamp":1763345292759,"commitType":"fix","commitMessage":"Resolve message encryption issue","progress":{"feature":4,"bugFixes":80,"performance":79,"security":15},"version":"6.1.28","buildNumber":3436}
+{"date":"2022-10-25T00:00:00+05:30","timestamp":1763345293578,"commitType":"style","commitMessage":"Improve accessibility colors","progress":{"feature":85,"bugFixes":23,"performance":7,"security":68},"version":"0.5.25","buildNumber":5064}
