@@ -1,1 +1,1 @@
-{"date":"2022-10-26T00:00:00+05:30","timestamp":1763345515108,"commitType":"fix","commitMessage":"Resolve theme switching bug","progress":{"feature":56,"bugFixes":94,"performance":59,"security":41},"version":"4.0.14","buildNumber":8036}
+{"date":"2022-10-26T00:00:00+05:30","timestamp":1763345515645,"commitType":"feat","commitMessage":"Create group chat feature","progress":{"feature":13,"bugFixes":10,"performance":91,"security":28},"version":"2.3.25","buildNumber":5061}
