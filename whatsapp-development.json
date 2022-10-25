@@ -1,1 +1,1 @@
-{"date":"2022-10-25T00:00:00+05:30","timestamp":1763345293578,"commitType":"style","commitMessage":"Improve accessibility colors","progress":{"feature":85,"bugFixes":23,"performance":7,"security":68},"version":"0.5.25","buildNumber":5064}
+{"date":"2022-10-26T00:00:00+05:30","timestamp":1763345294296,"commitType":"fix","commitMessage":"Fix GIF loading issue","progress":{"feature":90,"bugFixes":72,"performance":42,"security":2},"version":"5.0.4","buildNumber":9352}
