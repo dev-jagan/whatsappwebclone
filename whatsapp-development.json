@@ -1,1 +1,1 @@
-{"date":"2022-10-26T00:00:00+05:30","timestamp":1763345295472,"commitType":"docs","commitMessage":"Add terms of service docs","progress":{"feature":68,"bugFixes":85,"performance":64,"security":7},"version":"7.2.85","buildNumber":4854}
+{"date":"2022-10-27T00:00:00+05:30","timestamp":1763345296162,"commitType":"feat","commitMessage":"Add emoji picker and reactions","progress":{"feature":10,"bugFixes":98,"performance":24,"security":17},"version":"3.2.9","buildNumber":3003}
