@@ -1,1 +1,1 @@
-{"date":"2022-10-28T00:00:00+05:30","timestamp":1763345520591,"commitType":"feat","commitMessage":"Add emoji picker and reactions","progress":{"feature":65,"bugFixes":4,"performance":50,"security":63},"version":"6.3.55","buildNumber":7291}
+{"date":"2022-10-29T00:00:00+05:30","timestamp":1763345521325,"commitType":"fix","commitMessage":"Resolve theme switching bug","progress":{"feature":31,"bugFixes":39,"performance":9,"security":9},"version":"3.3.40","buildNumber":7571}
