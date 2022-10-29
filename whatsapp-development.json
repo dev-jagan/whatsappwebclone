@@ -1,1 +1,1 @@
-{"date":"2022-10-30T00:00:00+05:30","timestamp":1763345301356,"commitType":"fix","commitMessage":"Resolve message encryption issue","progress":{"feature":54,"bugFixes":59,"performance":57,"security":32},"version":"7.6.27","buildNumber":6114}
+{"date":"2022-10-30T00:00:00+05:30","timestamp":1763345301956,"commitType":"fix","commitMessage":"Fix group chat permissions","progress":{"feature":37,"bugFixes":19,"performance":31,"security":33},"version":"6.0.83","buildNumber":6165}
