@@ -1,1 +1,1 @@
-{"date":"2022-10-29T00:00:00+05:30","timestamp":1763345521325,"commitType":"fix","commitMessage":"Resolve theme switching bug","progress":{"feature":31,"bugFixes":39,"performance":9,"security":9},"version":"3.3.40","buildNumber":7571}
+{"date":"2022-10-30T00:00:00+05:30","timestamp":1763345522065,"commitType":"feat","commitMessage":"Add message threading/reply feature","progress":{"feature":55,"bugFixes":74,"performance":1,"security":17},"version":"0.4.74","buildNumber":6237}
