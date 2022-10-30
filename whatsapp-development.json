@@ -1,1 +1,1 @@
-{"date":"2022-10-30T00:00:00+05:30","timestamp":1763345301956,"commitType":"fix","commitMessage":"Fix group chat permissions","progress":{"feature":37,"bugFixes":19,"performance":31,"security":33},"version":"6.0.83","buildNumber":6165}
+{"date":"2022-10-31T00:00:00+05:30","timestamp":1763345302873,"commitType":"docs","commitMessage":"Add setup instructions","progress":{"feature":50,"bugFixes":84,"performance":36,"security":16},"version":"8.6.97","buildNumber":578}
