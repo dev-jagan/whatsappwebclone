@@ -1,1 +1,1 @@
-{"date":"2022-11-02T00:00:00+05:30","timestamp":1763345305317,"commitType":"docs","commitMessage":"Update privacy policy","progress":{"feature":31,"bugFixes":77,"performance":56,"security":50},"version":"6.0.5","buildNumber":9258}
+{"date":"2022-11-03T00:00:00+05:30","timestamp":1763345306047,"commitType":"feat","commitMessage":"Add message threading/reply feature","progress":{"feature":43,"bugFixes":20,"performance":95,"security":47},"version":"0.7.66","buildNumber":1050}
