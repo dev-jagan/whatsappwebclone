@@ -1,1 +1,1 @@
-{"date":"2022-11-04T00:00:00+05:30","timestamp":1763345308140,"commitType":"test","commitMessage":"Update integration tests","progress":{"feature":71,"bugFixes":99,"performance":64,"security":98},"version":"2.3.78","buildNumber":6362}
+{"date":"2022-11-05T00:00:00+05:30","timestamp":1763345308903,"commitType":"fix","commitMessage":"Fix location sharing accuracy","progress":{"feature":33,"bugFixes":79,"performance":92,"security":94},"version":"0.6.20","buildNumber":1507}
