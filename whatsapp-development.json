@@ -1,1 +1,1 @@
-{"date":"2022-11-05T00:00:00+05:30","timestamp":1763345308903,"commitType":"fix","commitMessage":"Fix location sharing accuracy","progress":{"feature":33,"bugFixes":79,"performance":92,"security":94},"version":"0.6.20","buildNumber":1507}
+{"date":"2022-11-06T00:00:00+05:30","timestamp":1763345309596,"commitType":"style","commitMessage":"Update color scheme and themes","progress":{"feature":57,"bugFixes":20,"performance":47,"security":93},"version":"6.1.58","buildNumber":2395}
