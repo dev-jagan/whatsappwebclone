@@ -1,1 +1,1 @@
-{"date":"2022-11-07T00:00:00+05:30","timestamp":1763345310511,"commitType":"fix","commitMessage":"Resolve voice message playback","progress":{"feature":40,"bugFixes":7,"performance":3,"security":46},"version":"9.2.70","buildNumber":1859}
+{"date":"2022-11-07T00:00:00+05:30","timestamp":1763345311146,"commitType":"style","commitMessage":"Improve responsive design","progress":{"feature":95,"bugFixes":81,"performance":44,"security":96},"version":"4.7.23","buildNumber":358}
