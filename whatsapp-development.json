@@ -1,1 +1,1 @@
-{"date":"2022-11-06T00:00:00+05:30","timestamp":1763345309596,"commitType":"style","commitMessage":"Update color scheme and themes","progress":{"feature":57,"bugFixes":20,"performance":47,"security":93},"version":"6.1.58","buildNumber":2395}
+{"date":"2022-11-07T00:00:00+05:30","timestamp":1763345310511,"commitType":"fix","commitMessage":"Resolve voice message playback","progress":{"feature":40,"bugFixes":7,"performance":3,"security":46},"version":"9.2.70","buildNumber":1859}
