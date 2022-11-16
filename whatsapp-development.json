@@ -1,1 +1,1 @@
-{"date":"2022-11-16T00:00:00+05:30","timestamp":1763345546816,"commitType":"feat","commitMessage":"Add file sharing capability","progress":{"feature":0,"bugFixes":97,"performance":36,"security":16},"version":"8.8.6","buildNumber":3608}
+{"date":"2022-11-17T00:00:00+05:30","timestamp":1763345547516,"commitType":"fix","commitMessage":"Resolve message encryption issue","progress":{"feature":27,"bugFixes":40,"performance":1,"security":61},"version":"3.1.83","buildNumber":1886}
