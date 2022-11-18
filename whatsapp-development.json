@@ -1,1 +1,1 @@
-{"date":"2022-11-18T00:00:00+05:30","timestamp":1763345550292,"commitType":"fix","commitMessage":"Fix group chat permissions","progress":{"feature":51,"bugFixes":83,"performance":63,"security":38},"version":"2.0.24","buildNumber":1378}
+{"date":"2022-11-19T00:00:00+05:30","timestamp":1763345551007,"commitType":"feat","commitMessage":"Add message translation feature","progress":{"feature":3,"bugFixes":82,"performance":66,"security":68},"version":"4.2.25","buildNumber":2535}
