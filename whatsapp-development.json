@@ -1,1 +1,1 @@
-{"date":"2022-11-19T00:00:00+05:30","timestamp":1763345551532,"commitType":"feat","commitMessage":"Add custom themes support","progress":{"feature":57,"bugFixes":88,"performance":76,"security":34},"version":"9.0.93","buildNumber":851}
+{"date":"2022-11-20T00:00:00+05:30","timestamp":1763345552233,"commitType":"fix","commitMessage":"Fix location sharing accuracy","progress":{"feature":32,"bugFixes":21,"performance":79,"security":87},"version":"2.5.15","buildNumber":2256}
