@@ -1,1 +1,1 @@
-{"date":"2022-11-20T00:00:00+05:30","timestamp":1763345552233,"commitType":"fix","commitMessage":"Fix location sharing accuracy","progress":{"feature":32,"bugFixes":21,"performance":79,"security":87},"version":"2.5.15","buildNumber":2256}
+{"date":"2022-11-20T00:00:00+05:30","timestamp":1763345552775,"commitType":"chore","commitMessage":"Optimize image assets","progress":{"feature":85,"bugFixes":75,"performance":6,"security":1},"version":"3.2.11","buildNumber":2805}
