@@ -1,1 +1,1 @@
-{"date":"2022-11-20T00:00:00+05:30","timestamp":1763345327968,"commitType":"fix","commitMessage":"Resolve voice message playback","progress":{"feature":65,"bugFixes":6,"performance":31,"security":52},"version":"6.3.80","buildNumber":6940}
+{"date":"2022-11-21T00:00:00+05:30","timestamp":1763345328728,"commitType":"feat","commitMessage":"Add emoji picker and reactions","progress":{"feature":48,"bugFixes":88,"performance":92,"security":79},"version":"6.1.90","buildNumber":4173}
