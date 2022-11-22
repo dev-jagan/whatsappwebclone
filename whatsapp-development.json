@@ -1,1 +1,1 @@
-{"date":"2022-11-23T00:00:00+05:30","timestamp":1763345330694,"commitType":"fix","commitMessage":"Resolve voice message playback","progress":{"feature":2,"bugFixes":28,"performance":15,"security":76},"version":"6.9.41","buildNumber":5665}
+{"date":"2022-11-23T00:00:00+05:30","timestamp":1763345331248,"commitType":"docs","commitMessage":"Add testing guidelines","progress":{"feature":47,"bugFixes":20,"performance":62,"security":54},"version":"6.8.84","buildNumber":7959}
