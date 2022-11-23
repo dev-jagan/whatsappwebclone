@@ -1,1 +1,1 @@
-{"date":"2022-11-23T00:00:00+05:30","timestamp":1763345556973,"commitType":"docs","commitMessage":"Add code style guidelines","progress":{"feature":80,"bugFixes":88,"performance":15,"security":37},"version":"0.7.31","buildNumber":9993}
+{"date":"2022-11-24T00:00:00+05:30","timestamp":1763345557678,"commitType":"fix","commitMessage":"Resolve image upload issue","progress":{"feature":19,"bugFixes":72,"performance":73,"security":56},"version":"2.8.14","buildNumber":9588}
