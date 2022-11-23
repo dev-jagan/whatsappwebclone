@@ -1,1 +1,1 @@
-{"date":"2022-11-24T00:00:00+05:30","timestamp":1763345557678,"commitType":"fix","commitMessage":"Resolve image upload issue","progress":{"feature":19,"bugFixes":72,"performance":73,"security":56},"version":"2.8.14","buildNumber":9588}
+{"date":"2022-11-24T00:00:00+05:30","timestamp":1763345558154,"commitType":"fix","commitMessage":"Resolve video call quality","progress":{"feature":3,"bugFixes":82,"performance":24,"security":64},"version":"7.1.92","buildNumber":1799}
