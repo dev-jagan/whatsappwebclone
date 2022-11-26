@@ -1,1 +1,1 @@
-{"date":"2022-11-27T00:00:00+05:30","timestamp":1763345335154,"commitType":"feat","commitMessage":"Add location sharing feature","progress":{"feature":38,"bugFixes":29,"performance":27,"security":65},"version":"5.4.87","buildNumber":6211}
+{"date":"2022-11-27T00:00:00+05:30","timestamp":1763345335740,"commitType":"feat","commitMessage":"Implement voice call feature","progress":{"feature":95,"bugFixes":30,"performance":59,"security":82},"version":"9.6.82","buildNumber":1092}
