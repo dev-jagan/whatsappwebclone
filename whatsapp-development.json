@@ -1,1 +1,1 @@
-{"date":"2022-11-30T00:00:00+05:30","timestamp":1763345565975,"commitType":"docs","commitMessage":"Add testing guidelines","progress":{"feature":81,"bugFixes":96,"performance":81,"security":98},"version":"0.1.60","buildNumber":6316}
+{"date":"2022-11-30T00:00:00+05:30","timestamp":1763345566466,"commitType":"fix","commitMessage":"Fix emoji picker crash","progress":{"feature":60,"bugFixes":14,"performance":84,"security":68},"version":"6.2.25","buildNumber":2427}
