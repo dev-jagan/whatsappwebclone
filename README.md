@@ -1,4 +1,4 @@
-# 📱 WhatsApp Web Clone
+# 📱 WhatsApp Web Clone (for recruiter)
 
 A real-time WhatsApp Web clone built with Next.js, MongoDB, and Socket.IO. This application demonstrates modern web development practices with real-time messaging capabilities.
 
